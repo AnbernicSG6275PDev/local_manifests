@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- sg6275p-common -->
+  <project path="device/anbernic/sg6275p-common" remote="github" name="AnbernicSG6275PDev/android_device_anbernic_sg6275p-common" />
+  <project path="vendor/anbernic/sg6275p-common" remote="github" name="AnbernicSG6275PDev/proprietary_vendor_anbernic_sg6275p-common" />
+
+  <!-- RGDDS -->
+  <project path="device/anbernic/RGDDS" remote="github" name="AnbernicSG6275PDev/android_device_anbernic_RGDDS" />
+  <project path="vendor/anbernic/RGDDS" remote="github" name="AnbernicSG6275PDev/proprietary_vendor_anbernic_RGDDS" />
+
+  <!-- sg6275p kernel -->
+  <project path="kernel/anbernic/sg6275p" remote="github" name="AnbernicSG6275PDev/android_kernel_anbernic_sg6275p" />
+  <project path="kernel/anbernic/sg6275p-devicetrees" remote="github" name="AnbernicSG6275PDev/android_kernel_anbernic_sg6275p-devicetrees" />
+  <project path="kernel/anbernic/sg6275p-modules" remote="github" name="AnbernicSG6275PDev/android_kernel_anbernic_sg6275p-modules" />
+
+  <!-- hardware -->
+  <project path="hardware/anbernic" remote="github" name="AnbernicSG6275PDev/android_hardware_anbernic" />
+</manifest>
